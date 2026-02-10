@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-horizontal {
+    background-color: rgb(255, 140, 0);
+    height: auto;
+}
+
+.navbar-horizontal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar-horizontal a {
+    display: block;
+    padding: 5px 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar-horizontal a:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.margin{
+    margin: auto;
+}
+.center{
+    text-align: center;
+}
+.font{
+    font-size: 75px;
+}
